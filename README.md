@@ -1,8 +1,8 @@
 # The Piano Lives Downstairs
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-u--gea--x--act--one--line--the--worst--advice--you--ever--e7336460-blue)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
-[![rank](https://img.shields.io/badge/rank-miuoas47--gif%2Fworst--advice--e7336460--v3--20261219-lightgrey)](https://github.com/miuoas47-gif/worst-advice-e7336460-v3-20261219)
-[![reward](https://img.shields.io/badge/reward-miuoas47--gif%2Fworst--advice--e7336460--v3--20261219-lightgrey)](https://github.com/miuoas47-gif/worst-advice-e7336460-v3-20261219)
+[![make.fun · u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460?utm_source=github&utm_medium=readme&utm_campaign=u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
+[![rank](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/miuoas47-gif/worst-advice-e7336460-v3-20261219/rank.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
+[![reward](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/miuoas47-gif/worst-advice-e7336460-v3-20261219/reward.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460?utm_source=github&utm_medium=readme&utm_campaign=u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
 
 An entry for the make.fun competition `u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460` ("One Line: The Worst Advice You Ever Actually Followed").
 
